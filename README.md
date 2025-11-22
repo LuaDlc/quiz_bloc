@@ -1,16 +1,15 @@
 # quiz_bloc
 
-A new Flutter project.
+Comparativo: Riverpod vs BLoC
 
-## Getting Started
+Performance:
+Ambos oferecem alta performance e gerenciamento eficiente de estado, mas o Riverpod tende a ser mais leve por não exigir Streams ou boilerplate adicional.
 
-This project is a starting point for a Flutter application.
+Testabilidade:
+BLoC é extremamente testável por ser baseado em Streams e possuir uma separação rígida de camadas. Riverpod também é  testável, porém com uma configuração mais simples e menos código.
 
-A few resources to get you started if this is your first Flutter project:
+Reatividade:
+Riverpod oferece reatividade mais intuitiva, com atualização automática apenas dos widgets que dependem daquele provider. No BLoC, a reatividade acontece via Streams e BlocBuilder, exigindo mais estrutura.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Curva de aprendizado:
+Riverpod tem curva de aprendizado menor e sintaxe mais enxuta. BLoC é mais verboso e exige entendimento profundo de eventos/estados, mas oferece uma separação de responsabilidades muito clara. Apesar disso, por ter feito outros projetos com Bloc, creio que consegui ter um entendimento melhor de Bloc, em comparativo com o Mobx, que é o que uso atualmente.
